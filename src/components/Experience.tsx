@@ -10,89 +10,72 @@ const Experience = () => {
 
   const experiences = [
     {
-      title: 'Senior Full Stack Developer',
-      company: 'TechCorp Solutions',
-      location: 'San Francisco, CA',
-      period: '2023 - Present',
-      type: 'Full-time',
-      description: 'Leading development of scalable web applications using React, Next.js, and Node.js. Mentoring junior developers and architecting robust backend solutions.',
+      title: 'Hacktoberfest 2024 Contributor',
+      company: 'DigitalOcean × GitHub',
+      location: 'Remote',
+      period: 'Oct 2024',
+      type: 'Open Source',
+      description:
+        'Contributed to open-source projects by fixing UI issues, improving responsiveness, and collaborating through Git-based workflows.',
       achievements: [
-        'Improved application performance by 40% through optimization',
-        'Led a team of 5 developers on multiple successful projects',
-        'Implemented CI/CD pipelines reducing deployment time by 60%',
+        'Fixed UI bugs and enhanced website responsiveness.',
+        'Collaborated using Git, GitHub, branching strategies, and pull requests.',
+        'Resolved merge conflicts and contributed through the open-source review process.'
       ],
-      technologies: ['React', 'Next.js', 'Node.js', 'PostgreSQL', 'AWS'],
+      technologies: ['Git', 'GitHub', 'HTML', 'CSS', 'JavaScript'],
       color: 'from-blue-500 to-purple-500'
     },
     {
-      title: 'Full Stack Developer',
-      company: 'Digital Innovations Inc',
-      location: 'New York, NY',
-      period: '2021 - 2023',
-      type: 'Full-time',
-      description: 'Developed and maintained multiple client projects using modern web technologies. Collaborated with design teams to create exceptional user experiences.',
+      title: 'Frontend Developer (Freelance)',
+      company: 'Confidential School Client',
+      location: 'Remote',
+      period: 'Oct 5, 2025 - Nov 17, 2025',
+      type: 'Freelance',
+      description:
+        'Worked on a school management web application by integrating a Spring Boot backend with a React frontend and implementing additional UI features based on project requirements.',
       achievements: [
-        'Built 15+ responsive web applications from scratch',
-        'Increased client satisfaction scores by 35%',
-        'Introduced automated testing reducing bugs by 50%',
+        'Integrated REST APIs developed in Spring Boot with the React frontend.',
+        'Developed responsive frontend components and pages based on evolving client requirements.',
+        'Collaborated with the backend developer to ensure seamless data flow and application functionality.'
       ],
-      technologies: ['Vue.js', 'Python', 'Django', 'MongoDB', 'Docker'],
-      color: 'from-green-500 to-teal-500'
-    },
-    {
-      title: 'Frontend Developer',
-      company: 'StartupXYZ',
-      location: 'Austin, TX',
-      period: '2020 - 2021',
-      type: 'Full-time',
-      description: 'Focused on frontend development and user interface design. Worked closely with UX designers to implement pixel-perfect designs.',
-      achievements: [
-        'Redesigned main product interface improving UX by 45%',
-        'Reduced page load times by 30% through optimization',
-        'Implemented responsive design across all platforms',
-      ],
-      technologies: ['React', 'JavaScript', 'SASS', 'REST APIs', 'Git'],
-      color: 'from-orange-500 to-red-500'
-    },
-    {
-      title: 'Junior Web Developer',
-      company: 'WebDev Agency',
-      location: 'Los Angeles, CA',
-      period: '2019 - 2020',
-      type: 'Full-time',
-      description: 'Started my professional journey building websites and learning modern development practices. Contributed to various client projects.',
-      achievements: [
-        'Delivered 20+ client websites on time and within budget',
-        'Learned and applied modern development frameworks',
-        'Collaborated effectively with senior developers',
-      ],
-      technologies: ['HTML', 'CSS', 'JavaScript', 'WordPress', 'PHP'],
-      color: 'from-purple-500 to-pink-500'
+      technologies: ['React', 'JavaScript', 'Spring Boot', 'REST APIs', 'Git', 'HeidiSQL'],
+      color: 'from-emerald-500 to-teal-500'
     }
   ]
 
   const education = [
     {
-      degree: 'Bachelor of Computer Science',
-      school: 'University of Technology',
-      location: 'California, USA',
-      period: '2016 - 2019',
-      description: 'Graduated Magna Cum Laude with focus on Software Engineering and Web Development.',
+      degree: 'Bachelor of Technology',
+      school: 'Zakir Husain College of Engineering & Technology',
+      location: 'Aligarh, Uttar Pradesh',
+      period: '2023 - 2027',
+      // description: 'Graduated Magna Cum Laude with focus on Software Engineering and Web Development.',
       achievements: [
-        'GPA: 3.8/4.0',
+        'GPA: 9.6/10',
         'President of Computer Science Club',
-        'Winner of Annual Hackathon 2019',
+        'Winner of NSD Software Hackathon 2024',
       ]
     },
     {
-      degree: 'Certified AWS Solutions Architect',
-      school: 'Amazon Web Services',
-      location: 'Online',
-      period: '2022',
-      description: 'Professional certification in cloud architecture and AWS services.',
+      degree: 'Senior Secondary',
+      school: 'STS Minto Circle',
+      location: 'Aligarh, Uttar Pradesh',
+      period: '2022 - 2023',
+      // description: 'Graduated Magna Cum Laude with focus on Software Engineering and Web Development.',
       achievements: [
-        'Scored 890/1000 on certification exam',
-        'Specialized in serverless architectures',
+        'Percentage: 92.2%',
+      ]
+    },
+    {
+      degree: 'High School',
+      school: 'Wisdom Public School',
+      location: 'Aligarh, Uttar Pradesh',
+      period: '2020 - 2021',
+      // description: 'Graduated Magna Cum Laude with focus on Software Engineering and Web Development.',
+      achievements: [
+        'Percentage: 95.6%',
+        'Third Rank in School',
+        'Won a First Prize medal in IMO Exam',
       ]
     }
   ]
@@ -211,7 +194,7 @@ const Experience = () => {
           {/* Education */}
           <div className="space-y-8">
             <h3 className="text-2xl md:text-3xl font-bold text-white text-center">
-              Education & Certifications
+              Education
             </h3>
             
             <div className="grid md:grid-cols-2 gap-8">
@@ -240,8 +223,6 @@ const Experience = () => {
                       </div>
                     </div>
                   </div>
-                  
-                  <p className="text-gray-300 mb-4 leading-relaxed">{edu.description}</p>
                   
                   <div>
                     <h5 className="text-white font-semibold mb-2">Highlights:</h5>

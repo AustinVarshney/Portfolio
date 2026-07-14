@@ -12,81 +12,82 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: 'E-Commerce Platform',
-      description: 'A full-stack e-commerce solution with advanced features like real-time inventory, payment integration, and admin dashboard.',
-      longDescription: 'Built with Next.js and Stripe integration, featuring real-time inventory management, user authentication, order tracking, and comprehensive admin panel.',
-      image: '🛒',
+      title: 'CampusCure',
+      description: 'A full-stack campus management platform for handling student doubts, complaints, and faculty interactions through secure role-based access.',
+      // longDescription: 'Backend service built with Node.js and Express, featuring JWT authentication, real-time updates, and comprehensive task management.',
+      image: '📓',
       category: 'fullstack',
-      technologies: ['Next.js', 'React', 'Stripe', 'MongoDB', 'Tailwind CSS'],
-      features: ['Payment Integration', 'Real-time Inventory', 'Admin Dashboard', 'Order Tracking'],
-      github: '#',
-      live: '#',
+      technologies: ['React','Node.js', 'Express', 'Supabase', 'JWT', 'Tailwind CSS', 'OpenCV', 'Chart.js'],
+      features: ['Role-based Authentication', 'Doubt & Complaint Management', 'Real-time Updates', 'Responsive Dashboards'],
+      github: 'https://github.com/AustinVarshney/CampusCure_Frontend',
+      live: 'https://campus-cure-frontend.vercel.app/',
       status: 'Completed'
     },
     {
       id: 2,
-      title: 'AI Chat Application',
-      description: 'Real-time chat application with AI integration, featuring smart responses and natural language processing.',
-      longDescription: 'Developed using React and Socket.io with OpenAI API integration for intelligent responses and conversation analysis.',
-      image: '🤖',
-      category: 'frontend',
-      technologies: ['React', 'Socket.io', 'OpenAI API', 'Node.js', 'CSS3'],
-      features: ['Real-time Messaging', 'AI Responses', 'File Sharing', 'User Presence'],
-      github: '#',
-      live: '#',
-      status: 'In Progress'
+      title: 'SmartFlow AI',
+      description: 'An AI-inspired smart traffic management prototype featuring adaptive traffic control and a browser-based 3D intersection simulation.',
+      // longDescription: 'React-based dashboard consuming weather APIs with location services, interactive charts, and responsive design.',
+      image: '🚥',
+      category: 'fullstack',
+      technologies: ['React', 'React Three Fiber', 'Three.js', 'Tailwind CSS', 'Recharts', 'TypeScript', 'Express.js', 'Socket.io'],
+      features: ['3D Traffic & Intersection Simulation', 'Adaptive Signal Logic', 'Emergency Vehicle Priority', 'Green Corridor Mechanism'],
+      github: 'https://github.com/AustinVarshney/SmartFlow_AI-Frontend',
+      live: 'https://smart-flow-ai-intelligent-traffic-e.vercel.app/',
+      status: 'Completed'
     },
     {
       id: 3,
-      title: 'Task Management API',
-      description: 'RESTful API for task management with authentication, real-time notifications, and team collaboration features.',
-      longDescription: 'Backend service built with Node.js and Express, featuring JWT authentication, real-time updates, and comprehensive task management.',
-      image: '📋',
-      category: 'backend',
-      technologies: ['Node.js', 'Express', 'MongoDB', 'JWT', 'Socket.io'],
-      features: ['Authentication', 'Real-time Updates', 'Team Collaboration', 'API Documentation'],
-      github: '#',
-      live: '#',
+      title: 'System Drift',
+      description: 'Browser-based adaptive system simulation featuring real-time gameplay analytics, authentication, leaderboards, and interactive tutorials. Built with a responsive UI, smooth animations, and performance-focused architecture.',
+      // longDescription: 'Complete social platform with user authentication, post management, real-time chat, and comprehensive user profiles.',
+      image: '👾',
+      category: 'fullstack',
+      technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Recharts', 'Sonner', 'Supabase', 'Express API'],
+      features: ['User authentication & protected routes', 'Analytics dashboard & global leaderboard', 'Responsive UI with smooth animations', 'Audio effects, hints & guided tutorials'],
+      github: 'https://github.com/rupeshv2121/system_collapse_frontend',
+      live: 'https://system-collapse-frontend.vercel.app/',
       status: 'Completed'
     },
     {
       id: 4,
-      title: 'Weather Dashboard',
-      description: 'Beautiful weather dashboard with location-based forecasts, interactive maps, and detailed analytics.',
-      longDescription: 'React-based dashboard consuming weather APIs with location services, interactive charts, and responsive design.',
-      image: '🌤️',
+      title: 'Web Code Editor',
+      description: 'A lightweight online code editor that executes HTML, CSS, and JavaScript with live preview.',
+      // longDescription: 'Advanced analytics platform built with React and D3.js, featuring interactive visualizations and real-time data processing.',
+      image: '👨‍💻',
       category: 'frontend',
-      technologies: ['React', 'Chart.js', 'Weather API', 'Geolocation', 'SCSS'],
-      features: ['Location Services', 'Interactive Charts', 'Forecast Analytics', 'Mobile Responsive'],
-      github: '#',
-      live: '#',
+      technologies: ['HTML', 'CSS', 'JavaScript'],
+      features: ['Live Code Preview', 'HTML/CSS/JS Support', 'Responsive Interface'],
+      github: 'https://github.com/AustinVarshney/WEB_CODE_EDITOR',
+      live: 'https://web-code-editor-omega.vercel.app/',
       status: 'Completed'
     },
+    
     {
       id: 5,
-      title: 'Social Media Platform',
-      description: 'Full-stack social media platform with posts, comments, real-time messaging, and user profiles.',
-      longDescription: 'Complete social platform with user authentication, post management, real-time chat, and comprehensive user profiles.',
-      image: '📱',
+      title: 'AssetFlow',
+      description: 'A full-stack enterprise asset management system for tracking organizational assets, allocations, maintenance, audits, and resource bookings through role-based workflows.',
+      // longDescription: 'Advanced analytics platform built with React and D3.js, featuring interactive visualizations and real-time data processing.',
+      image: '👨‍💼',
       category: 'fullstack',
-      technologies: ['Next.js', 'PostgreSQL', 'Prisma', 'NextAuth', 'Tailwind CSS'],
-      features: ['User Profiles', 'Real-time Chat', 'Post Management', 'Friend System'],
-      github: '#',
+      technologies: ['React', 'TypeScript', 'Tailwind CSS', 'PostgreSQL', 'Prisma', 'NodeJS', 'Express.js', 'JWT'],
+      features: ['Role-based asset & inventory management', 'Asset allocation, transfers & resource booking', 'Maintenance tickets & audit workflows', 'Analytics dashboards & activity logs'],
+      github: 'https://github.com/rupeshv2121/AssetFlow-Odoo-Hackathon-2026',
       live: '#',
       status: 'In Progress'
     },
     {
       id: 6,
-      title: 'Analytics Dashboard',
-      description: 'Data visualization dashboard with interactive charts, real-time metrics, and comprehensive reporting.',
-      longDescription: 'Advanced analytics platform built with React and D3.js, featuring interactive visualizations and real-time data processing.',
-      image: '📊',
-      category: 'frontend',
-      technologies: ['React', 'D3.js', 'Python', 'FastAPI', 'PostgreSQL'],
-      features: ['Interactive Charts', 'Real-time Metrics', 'Data Export', 'Custom Reports'],
+      title: 'E-Commerce Platform',
+      description: 'A full-stack e-commerce solution with advanced features like real-time inventory, payment integration, and admin dashboard.',
+      // longDescription: 'Built with Next.js and Stripe integration, featuring real-time inventory management, user authentication, order tracking, and comprehensive admin panel.',
+      image: '🛒',
+      category: 'fullstack',
+      technologies: ['React', 'Stripe', 'MongoDB', 'Tailwind CSS'],
+      features: ['Payment Integration', 'Real-time Inventory', 'Admin Dashboard', 'Order Tracking'],
       github: '#',
       live: '#',
-      status: 'Completed'
+      status: 'In Progress'
     }
   ]
 
@@ -94,7 +95,7 @@ const Projects = () => {
     { id: 'all', name: 'All Projects', count: projects.length },
     { id: 'fullstack', name: 'Full Stack', count: projects.filter(p => p.category === 'fullstack').length },
     { id: 'frontend', name: 'Frontend', count: projects.filter(p => p.category === 'frontend').length },
-    { id: 'backend', name: 'Backend', count: projects.filter(p => p.category === 'backend').length },
+    // { id: 'backend', name: 'Backend', count: projects.filter(p => p.category === 'backend').length },
   ]
 
   const filteredProjects = filter === 'all' 
@@ -197,70 +198,73 @@ const Projects = () => {
                   </div>
                 </div>
 
-                <div className="p-6 space-y-4">
-                  <div>
-                    <h3 className="text-xl font-bold text-white mb-2 group-hover:text-purple-400 transition-colors duration-300">
-                      {project.title}
-                    </h3>
-                    <p className="text-gray-400 text-sm leading-relaxed">
-                      {project.description}
-                    </p>
-                  </div>
+                <div className="p-6 space-y-4 flex flex-col place-content-between h-[calc(100%-12rem)]">
+                  <div className="space-y-4">
+                    <div>
+                      <h3 className="text-xl font-bold text-white mb-2 group-hover:text-purple-400 transition-colors duration-300">
+                        {project.title}
+                      </h3>
+                      <p className="text-gray-400 text-sm leading-relaxed">
+                        {project.description}
+                      </p>
+                    </div>
 
-                  {/* Technologies */}
-                  <div className="flex flex-wrap gap-2">
-                    {project.technologies.slice(0, 3).map((tech) => (
-                      <span
-                        key={tech}
-                        className="bg-gray-700/50 text-gray-300 px-2 py-1 rounded-md text-xs border border-gray-600/50"
-                      >
-                        {tech}
-                      </span>
-                    ))}
-                    {project.technologies.length > 3 && (
-                      <span className="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-md text-xs border border-purple-500/30">
-                        +{project.technologies.length - 3} more
-                      </span>
-                    )}
-                  </div>
-
-                  {/* Features */}
-                  <div className="space-y-2">
-                    <h4 className="text-white font-semibold text-sm">Key Features:</h4>
-                    <div className="space-y-1">
-                      {project.features.slice(0, 2).map((feature, i) => (
-                        <div key={i} className="flex items-center space-x-2 text-gray-400 text-xs">
-                          <div className="w-1 h-1 bg-blue-400 rounded-full" />
-                          <span>{feature}</span>
-                        </div>
+                    {/* Technologies */}
+                    <div className="flex flex-wrap gap-2">
+                      {project.technologies.map((tech) => (
+                        <span
+                          key={tech}
+                          className="bg-gray-700/50 text-gray-300 px-2 py-1 rounded-md text-xs border border-gray-600/50"
+                        >
+                          {tech}
+                        </span>
                       ))}
+                      {/* {project.technologies.length > 3 && (
+                        <span className="bg-purple-500/20 text-purple-400 px-2 py-1 rounded-md text-xs border border-purple-500/30">
+                          +{project.technologies.length - 3} more
+                        </span>
+                      )} */}
+                    </div>
+
+                    {/* Features */}
+                    <div className="space-y-2">
+                      <h4 className="text-white font-semibold text-sm">Key Features:</h4>
+                      <div className="space-y-1">
+                        {project.features.map((feature, i) => (
+                          <div key={i} className="flex items-center space-x-2 text-gray-400 text-xs">
+                            <div className="w-1 h-1 bg-blue-400 rounded-full" />
+                            <span>{feature}</span>
+                          </div>
+                        ))}
+                      </div>
                     </div>
                   </div>
-
-                  {/* Action Buttons */}
-                  <div className="flex space-x-3 pt-4">
-                    <motion.a
-                      href={project.live}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      whileHover={{ scale: 1.05 }}
-                      whileTap={{ scale: 0.95 }}
-                      className="flex-1 bg-gradient-to-r from-blue-500 to-purple-500 text-white px-4 py-2 rounded-lg font-semibold text-sm flex items-center justify-center space-x-2 hover:shadow-lg transition-all duration-300"
-                    >
-                      <Eye size={16} />
-                      <span>Live Demo</span>
-                    </motion.a>
-                    
-                    <motion.a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      whileHover={{ scale: 1.05 }}
-                      whileTap={{ scale: 0.95 }}
-                      className="px-4 py-2 border border-gray-600 text-gray-300 rounded-lg hover:bg-gray-700/50 transition-all duration-300 flex items-center justify-center"
-                    >
-                      <Github size={16} />
-                    </motion.a>
+                  <div>
+                    {/* Action Buttons */}
+                    <div className="flex space-x-3 pt-4">
+                      <motion.a
+                        href={project.live}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        whileHover={{ scale: 1.05 }}
+                        whileTap={{ scale: 0.95 }}
+                        className="flex-1 bg-gradient-to-r from-blue-500 to-purple-500 text-white px-4 py-2 rounded-lg font-semibold text-sm flex items-center justify-center space-x-2 hover:shadow-lg transition-all duration-300"
+                      >
+                        <Eye size={16} />
+                        <span>Live Demo</span>
+                      </motion.a>
+                      
+                      <motion.a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        whileHover={{ scale: 1.05 }}
+                        whileTap={{ scale: 0.95 }}
+                        className="px-4 py-2 border border-gray-600 text-gray-300 rounded-lg hover:bg-gray-700/50 transition-all duration-300 flex items-center justify-center"
+                      >
+                        <Github size={16} />
+                      </motion.a>
+                    </div>
                   </div>
                 </div>
               </motion.div>

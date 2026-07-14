@@ -252,18 +252,20 @@ const Hero = () => {
               <Sparkles size={16} className="relative z-10" />
             </motion.button>
             
-            <motion.button
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-              className="group relative overflow-hidden border-2 border-blue-500 text-white px-10 py-4 rounded-2xl font-semibold transition-all duration-300 flex items-center space-x-3 backdrop-blur-sm shadow-lg"
-            >
-              {/* Sliding Background */}
-              <div className="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-600 -translate-x-full group-hover:translate-x-0 transition-transform duration-300 ease-out" />
+            <a href="/Resume.pdf" download="Austin_Varshney_Resume.pdf">
+              <motion.button
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                className="group relative overflow-hidden border-2 border-blue-500 text-white px-10 py-4 rounded-2xl font-semibold transition-all duration-300 flex items-center space-x-3 backdrop-blur-sm shadow-lg"
+              >
+                {/* Sliding Background */}
+                <div className="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-600 -translate-x-full group-hover:translate-x-0 transition-transform duration-300 ease-out" />
 
-              {/* Content */}
-              <Download size={20} className={`relative z-10 !ml-0`} />
-              <span className="relative z-10">Download Resume</span>
-            </motion.button>
+                {/* Content */}
+                <Download size={20} className={`relative z-10 !ml-0`} />
+                <span className="relative z-10">Download Resume</span>
+              </motion.button>
+            </a>
           </motion.div>
 
           {/* Enhanced Social Links */}

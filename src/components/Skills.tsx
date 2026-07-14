@@ -2,16 +2,39 @@
 
 import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
-import { 
-  Code2, 
-  Database, 
-  Palette, 
-  Server, 
-  Smartphone, 
+import {
+  Code2,
+  Database,
+  Palette,
+  Server,
+  Smartphone,
   Globe,
   GitBranch,
   Cloud
 } from 'lucide-react'
+import {
+  FaBookOpen,
+  FaChartBar,
+  FaCode,
+  FaCodeBranch,
+  FaDatabase,
+  FaDocker,
+  FaFigma,
+  FaGitAlt,
+  FaGithub,
+  FaJsSquare,
+  FaLaptopCode,
+  FaLock,
+  FaMagic,
+  FaNetworkWired,
+  FaNodeJs,
+  FaPython,
+  FaReact,
+  FaRocket,
+  FaShieldAlt,
+  FaVideo,
+} from 'react-icons/fa'
+import { SiExpress, SiMaterialdesign, SiMongodb, SiMysql, SiSupabase, SiTailwindcss } from 'react-icons/si'
 
 const Skills = () => {
   const ref = useRef(null)
@@ -23,10 +46,10 @@ const Skills = () => {
       icon: Code2,
       color: 'from-blue-500 to-cyan-500',
       skills: [
-        { name: 'React/Next.js', level: 95 },
-        { name: 'TypeScript', level: 90 },
-        { name: 'Tailwind CSS', level: 92 },
-        { name: 'Vue.js', level: 85 },
+        { name: 'React.js', level: 90 },
+        { name: 'JavaScript', level: 92 },
+        { name: 'Tailwind CSS', level: 90 },
+        { name: 'Material UI', level: 82 },
       ]
     },
     {
@@ -35,46 +58,59 @@ const Skills = () => {
       color: 'from-green-500 to-emerald-500',
       skills: [
         { name: 'Node.js', level: 88 },
-        { name: 'Python', level: 85 },
-        { name: 'Express.js', level: 90 },
-        { name: 'REST APIs', level: 92 },
+        { name: 'Express.js', level: 88 },
+        { name: 'REST APIs', level: 90 },
+        { name: 'JWT Authentication', level: 85 },
       ]
     },
     {
-      title: 'Database & Cloud',
+      title: 'Databases & Tools',
       icon: Database,
       color: 'from-purple-500 to-pink-500',
       skills: [
-        { name: 'MongoDB', level: 88 },
-        { name: 'PostgreSQL', level: 85 },
-        { name: 'AWS', level: 80 },
-        { name: 'Docker', level: 78 },
+        { name: 'MongoDB', level: 90 },
+        { name: 'MySQL', level: 82 },
+        { name: 'Supabase', level: 85 },
+        { name: 'Docker', level: 75 },
       ]
     },
     {
-      title: 'Tools & Others',
+      title: 'Developer Tools',
       icon: GitBranch,
       color: 'from-orange-500 to-red-500',
       skills: [
-        { name: 'Git/GitHub', level: 95 },
-        { name: 'VS Code', level: 98 },
+        { name: 'Git & GitHub', level: 90 },
+        { name: 'VS Code', level: 95 },
         { name: 'Figma', level: 80 },
-        { name: 'Agile/Scrum', level: 85 },
+        { name: 'Jupyter Notebook', level: 75 },
       ]
     }
   ]
 
   const technologies = [
-    { name: 'React', icon: '⚛️' },
-    { name: 'Next.js', icon: '▲' },
-    { name: 'TypeScript', icon: '📘' },
-    { name: 'Node.js', icon: '🟢' },
-    { name: 'Python', icon: '🐍' },
-    { name: 'MongoDB', icon: '🍃' },
-    { name: 'AWS', icon: '☁️' },
-    { name: 'Docker', icon: '🐳' },
-    { name: 'Git', icon: '📝' },
-    { name: 'Figma', icon: '🎨' },
+    { name: 'React', icon: FaReact },
+    { name: 'JavaScript', icon: FaJsSquare },
+    { name: 'Node.js', icon: FaNodeJs },
+    { name: 'Express', icon: SiExpress },
+    { name: 'MongoDB', icon: SiMongodb },
+    { name: 'MySQL', icon: SiMysql },
+    { name: 'Supabase', icon: SiSupabase },
+    { name: 'Docker', icon: FaDocker },
+    { name: 'Git', icon: FaGitAlt },
+    { name: 'GitHub', icon: FaGithub },
+    { name: 'Python', icon: FaPython },
+    { name: 'Tailwind CSS', icon: SiTailwindcss },
+    { name: 'Material UI', icon: SiMaterialdesign },
+    { name: 'Chart.js', icon: FaChartBar },
+    { name: 'JWT', icon: FaShieldAlt },
+    { name: 'bcrypt', icon: FaLock },
+    { name: 'REST APIs', icon: FaCodeBranch },
+    { name: 'CORS', icon: FaNetworkWired },
+    { name: 'Figma', icon: FaFigma },
+    { name: 'VS Code', icon: FaLaptopCode },
+    { name: 'Jupyter', icon: FaBookOpen },
+    { name: 'Premiere Pro', icon: FaVideo },
+    { name: 'After Effects', icon: FaMagic },
   ]
 
   return (
@@ -163,25 +199,31 @@ const Skills = () => {
             </motion.h3>
             
             <div className="flex flex-wrap justify-center gap-4">
-              {technologies.map((tech, index) => (
-                <motion.div
-                  key={tech.name}
-                  initial={{ scale: 0, opacity: 0 }}
-                  animate={isInView ? { scale: 1, opacity: 1 } : { scale: 0, opacity: 0 }}
-                  transition={{ 
-                    duration: 0.5, 
-                    delay: 1 + (index * 0.1),
-                    type: "spring",
-                    stiffness: 260,
-                    damping: 20
-                  }}
-                  whileHover={{ scale: 1.1, y: -5 }}
-                  className="bg-gray-800/50 border border-gray-700/50 rounded-xl p-4 hover:border-purple-500/50 transition-all duration-300 cursor-default"
-                >
-                  <div className="text-2xl mb-2">{tech.icon}</div>
-                  <div className="text-gray-300 text-sm font-medium">{tech.name}</div>
-                </motion.div>
-              ))}
+              {technologies.map((tech, index) => {
+                const Icon = tech.icon
+
+                return (
+                  <motion.div
+                    key={tech.name}
+                    initial={{ scale: 0, opacity: 0 }}
+                    animate={isInView ? { scale: 1, opacity: 1 } : { scale: 0, opacity: 0 }}
+                    transition={{ 
+                      duration: 0.5, 
+                      delay: 1 + (index * 0.1),
+                      type: "spring",
+                      stiffness: 260,
+                      damping: 20
+                    }}
+                    whileHover={{ scale: 1.1, y: -5 }}
+                    className="bg-gray-800/50 border border-gray-700/50 rounded-xl p-4 hover:border-purple-500/50 transition-all duration-300 cursor-default"
+                  >
+                    <div className="mb-2 flex justify-center">
+                      <Icon className="w-6 h-6 text-cyan-400" />
+                    </div>
+                    <div className="text-gray-300 text-sm font-medium">{tech.name}</div>
+                  </motion.div>
+                )
+              })}
             </div>
           </div>
 

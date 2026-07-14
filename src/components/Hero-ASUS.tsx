@@ -261,7 +261,7 @@ const Hero = () => {
             
             <motion.a
               href="/Resume.pdf"
-              download="Resume.pdf"
+              download="Austin_Varshney_Resume.pdf"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="group relative border-2 border-purple-500 text-purple-400 px-10 py-4 rounded-2xl font-semibold transition-all duration-300 inline-flex items-center space-x-3 overflow-hidden cursor-pointer backdrop-blur-sm hover:text-white"
