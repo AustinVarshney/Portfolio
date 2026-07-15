@@ -2,7 +2,7 @@
 
 import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
-import { Code2, Heart, Coffee, Zap, Award, Users, Trophy, Medal, GitBranch, Star, Sparkles } from 'lucide-react'
+import { Code2, Zap, Award, Users, Trophy, Medal, GitBranch, Star, Sparkles } from 'lucide-react'
 
 const About = () => {
   const ref = useRef(null)
@@ -148,7 +148,7 @@ const About = () => {
 
               {/* Stats Grid */}
               <div className="grid grid-cols-2 gap-4">
-                {stats.map(({ label, value, icon: Icon, color, bgColor }, index) => (
+                {stats.map(({ label, value, icon: Icon, color, bgColor }) => (
                   <motion.div
                     key={label}
                     variants={itemVariants}
@@ -174,7 +174,7 @@ const About = () => {
                   <span>Achievements</span>
                 </h4>
                 <div className="grid grid-cols-2 gap-3">
-                  {achievements.map(({ icon: Icon, title, desc }, index) => (
+                  {achievements.map(({ icon: Icon, title, desc }) => (
                     <motion.div
                       key={title}
                       whileHover={{ scale: 1.02 }}

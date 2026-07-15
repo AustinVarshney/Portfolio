@@ -2,7 +2,7 @@
 
 import { motion, useInView } from 'framer-motion'
 import { useRef, useState } from 'react'
-import { ExternalLink, Github, Eye, Filter } from 'lucide-react'
+import { Github, Eye, Filter } from 'lucide-react'
 
 const Projects = () => {
   const ref = useRef(null)

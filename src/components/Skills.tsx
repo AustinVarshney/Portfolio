@@ -5,19 +5,12 @@ import { useRef } from 'react'
 import {
   Code2,
   Database,
-  Palette,
   Server,
-  Smartphone,
-  Globe,
   GitBranch,
-  Cloud
 } from 'lucide-react'
 import {
-  FaBookOpen,
   FaChartBar,
-  FaCode,
   FaCodeBranch,
-  FaDatabase,
   FaDocker,
   FaFigma,
   FaGitAlt,
@@ -30,7 +23,6 @@ import {
   FaNodeJs,
   FaPython,
   FaReact,
-  FaRocket,
   FaShieldAlt,
   FaVideo,
 } from 'react-icons/fa'

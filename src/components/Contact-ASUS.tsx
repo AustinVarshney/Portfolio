@@ -11,7 +11,6 @@ import {
   Clock,
   Github,
   Linkedin,
-  Twitter,
   Instagram
 } from 'lucide-react'
 

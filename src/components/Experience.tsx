@@ -2,7 +2,7 @@
 
 import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
-import { Briefcase, Calendar, MapPin, ExternalLink } from 'lucide-react'
+import { Briefcase, Calendar, MapPin } from 'lucide-react'
 
 const Experience = () => {
   const ref = useRef(null)

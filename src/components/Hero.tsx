@@ -1,7 +1,7 @@
 'use client'
 
 import { motion, useScroll, useTransform } from 'framer-motion'
-import { ArrowDown, Github, Linkedin, Mail, Download, Sparkles, Code, Zap } from 'lucide-react'
+import { Github, Linkedin, Mail, Download, Sparkles, Code, Zap } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import MyPhoto from '../../public/photo.png'
 import Image from 'next/image'
