@@ -2,7 +2,7 @@
 
 import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
-import { Code2, Heart, Coffee, Zap, Award, Users, Target, Sparkles } from 'lucide-react'
+import { Code2, Heart, Coffee, Zap, Award, Users, Trophy, Medal, GitBranch, Star, Sparkles } from 'lucide-react'
 
 const About = () => {
   const ref = useRef(null)
@@ -34,9 +34,47 @@ const About = () => {
     { label: 'Projects Completed', value: '5+', icon: Code2, color: 'from-purple-500 to-pink-500', bgColor: 'bg-purple-500/10' },
   ]
 
+  // const achievements = [
+  //   { icon: Award, title: 'Top Performer', desc: 'Consistently delivered high-quality projects' },
+  //   { icon: Users, title: 'Team Player', desc: 'Collaborated with 5+ developers' },
+  // ]
+
   const achievements = [
-    { icon: Award, title: 'Top Performer', desc: 'Consistently delivered high-quality projects' },
-    { icon: Users, title: 'Team Player', desc: 'Collaborated with 5+ developers' },
+    {
+      icon: Award,
+      title: 'Top Performer',
+      desc: 'Winner of the AMURoboclub NSD Software Hackathon.'
+    },
+    {
+      icon: Users,
+      title: 'Team Player',
+      desc: 'Collaborated on multiple hackathon projects in fast-paced team environments.'
+    },
+    {
+      icon: Trophy,
+      title: 'IGNITE Hackathon Finalist',
+      desc: 'Finalist in the IGNITE Hackathon 2025 organized by StarLab Capital.'
+    },
+    {
+      icon: Medal,
+      title: 'AIR 15',
+      desc: 'Secured AIR 15 in the AMUEEE examination.'
+    },
+    {
+      icon: Medal,
+      title: 'Mathematics Olympiad',
+      desc: 'Gold Medalist in the Indian Mathematics Olympiad (School Level).'
+    },
+    {
+      icon: GitBranch,
+      title: 'Hacktoberfest 2024',
+      desc: 'Recognized contributor through successful open-source contributions.'
+    },
+    {
+      icon: Star,
+      title: 'System Collapse Hackathon',
+      desc: 'Project evaluated by 30+ industry engineers with a technical score of 3.51/5.00.'
+    },
   ]
 
   return (
@@ -226,24 +264,25 @@ const About = () => {
 
               {/* Call to Action */}
               <motion.div
-                className="flex flex-col sm:flex-row gap-4"
-                whileHover={{ scale: 1.02 }}
+                className="flex flex-col sm:flex-row gap-4 items-start"
+                // whileHover={{ scale: 1.02 }}
               >
                 <motion.button
-                  whileHover={{ scale: 1.05, boxShadow: "0 20px 40px rgba(139, 92, 246, 0.3)" }}
+                  whileHover={{ scale: 1.02, y: -2, boxShadow: "0 12px 28px rgba(99,102,241,0.28)"}}
                   whileTap={{ scale: 0.95 }}
                   onClick={() => document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' })}
-                  className="btn-animated bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white px-8 py-4 rounded-2xl font-semibold shadow-lg hover:shadow-2xl transition-all duration-300 flex items-center space-x-2"
+                  className="w-fit btn-animated bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white px-8 py-4 rounded-2xl font-semibold shadow-lg hover:shadow-2xl transition-all duration-200 ease-out flex items-center space-x-2"
                 >
                   <span>Let's Work Together</span>
                   <Zap size={20} />
                 </motion.button>
                 
                 <motion.button
-                  whileHover={{ scale: 1.05 }}
+                  // whileHover={{ scale: 1.05 }}
+                  whileHover={{ scale: 1.02, y: -2, boxShadow: "0 10px 24px rgba(168,85,247,0.16)"}}
                   whileTap={{ scale: 0.95 }}
                   onClick={() => document.querySelector('#projects')?.scrollIntoView({ behavior: 'smooth' })}
-                  className="border-2 border-purple-500 text-purple-400 hover:bg-purple-500 hover:text-white px-8 py-4 rounded-2xl font-semibold transition-all duration-300 flex items-center space-x-2"
+                  className="w-fit border-2 border-purple-500 text-purple-400 hover:bg-purple-500 hover:text-white px-8 py-4 rounded-2xl font-semibold transition-all duration-200 ease-out flex items-center space-x-2"
                 >
                   <span>View My Work</span>
                   <Code2 size={20} />

@@ -3,6 +3,8 @@
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { ArrowDown, Github, Linkedin, Mail, Download, Sparkles, Code, Zap } from 'lucide-react'
 import { useEffect, useState } from 'react'
+import MyPhoto from '../../public/photo.png'
+import Image from 'next/image'
 
 const Hero = () => {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 })
@@ -154,8 +156,9 @@ const Hero = () => {
               <div className="absolute -inset-4 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 rounded-full blur-lg opacity-60 group-hover:opacity-100 animate-pulse transition-opacity duration-300" />
               <div className="relative w-36 h-36 md:w-44 md:h-44 rounded-full bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 p-1 shadow-2xl">
                 <div className="w-full h-full rounded-full bg-gray-800 flex items-center justify-center text-6xl relative overflow-hidden">
-                  <span className="relative z-10">👨‍💻</span>
-                  <div className="absolute inset-0 bg-gradient-to-br from-blue-500/20 to-purple-500/20" />
+                  {/* <span className="relative z-10">👨‍💻</span> */}
+                  <Image src={MyPhoto} alt="Image Broken"  width={300} height={300} className='mt-[2rem]'/>
+                  <div className="absolute inset-0 bg-gradient-to-br from-blue-500/20" />
                 </div>
               </div>
               {/* Floating status indicator */}

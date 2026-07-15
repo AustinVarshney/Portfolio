@@ -106,28 +106,15 @@ const Footer = () => {
 
         {/* Bottom Footer */}
         <div className="py-6 border-t border-gray-800">
-          <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-            <div className="flex items-center space-x-2 text-gray-400">
-              <span>© {currentYear} Made with</span>
-              <motion.div
-                animate={{ scale: [1, 1.2, 1] }}
-                transition={{ duration: 1, repeat: Infinity }}
-              >
-                <Heart className="text-red-500 fill-current" size={16} />
-              </motion.div>
-              <span>by Austin Varshney. All rights reserved.</span>
-            </div>
-
-            {/* Back to Top Button */}
-            <motion.button
-              onClick={scrollToTop}
-              whileHover={{ scale: 1.1, y: -2 }}
-              whileTap={{ scale: 0.95 }}
-              className="flex items-center space-x-2 text-gray-400 hover:text-white transition-colors duration-300 bg-gray-800 px-4 py-2 rounded-full hover:bg-gray-700"
+          <div className="flex justify-center items-center space-x-2 text-gray-400">
+            <span>© {currentYear} Made with</span>
+            <motion.div
+              animate={{ scale: [1, 1.2, 1] }}
+              transition={{ duration: 1, repeat: Infinity }}
             >
-              <span className="text-sm">Back to Top</span>
-              <ArrowUp size={16} />
-            </motion.button>
+              <Heart className="text-red-500 fill-current" size={16} />
+            </motion.div>
+            <span>by Austin Varshney. All rights reserved.</span>
           </div>
         </div>
       </div>

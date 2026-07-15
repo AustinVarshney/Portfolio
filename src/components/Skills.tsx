@@ -108,7 +108,7 @@ const Skills = () => {
     { name: 'CORS', icon: FaNetworkWired },
     { name: 'Figma', icon: FaFigma },
     { name: 'VS Code', icon: FaLaptopCode },
-    { name: 'Jupyter', icon: FaBookOpen },
+    // { name: 'Jupyter', icon: FaBookOpen },
     { name: 'Premiere Pro', icon: FaVideo },
     { name: 'After Effects', icon: FaMagic },
   ]
