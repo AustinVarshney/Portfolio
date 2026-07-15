@@ -134,7 +134,7 @@ const Projects = () => {
               transition={{ duration: 0.6, delay: 0.4 }}
               className="text-gray-400 mt-6 max-w-2xl mx-auto"
             >
-              Here are some of the projects I've worked on. Each one represents a unique challenge 
+              Here are some of the projects I&apos;ve worked on. Each one represents a unique challenge
               and showcases different aspects of my development skills.
             </motion.p>
           </div>
@@ -279,7 +279,7 @@ const Projects = () => {
             className="text-center"
           >
             <p className="text-gray-400 mb-6">
-              Interested in working together? Let's discuss your project!
+              Interested in working together? Let&apos;s discuss your project!
             </p>
             <motion.button
               whileHover={{ scale: 1.05 }}

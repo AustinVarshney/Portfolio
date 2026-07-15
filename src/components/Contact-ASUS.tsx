@@ -114,7 +114,7 @@ const Contact = () => {
               transition={{ duration: 0.6, delay: 0.4 }}
               className="text-gray-400 mt-6 max-w-2xl mx-auto"
             >
-              I'm always open to discussing new opportunities, creative projects, 
+              I&apos;m always open to discussing new opportunities, creative projects,
               or just having a chat about technology and development.
             </motion.p>
           </div>
@@ -129,11 +129,11 @@ const Contact = () => {
             >
               <div>
                 <h3 className="text-2xl md:text-3xl font-bold text-white mb-6">
-                  Let's Start a Conversation
+                  Let&apos;s Start a Conversation
                 </h3>
                 <p className="text-gray-300 leading-relaxed mb-8">
                   Whether you have a project in mind, want to collaborate, or just want to say hello, 
-                  I'd love to hear from you. Choose the method that works best for you!
+                  I&apos;d love to hear from you. Choose the method that works best for you!
                 </p>
               </div>
 

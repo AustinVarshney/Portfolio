@@ -166,7 +166,7 @@ const Navigation = () => {
               >
                 <span className="relative z-10 flex items-center space-x-2">
                   <Mail size={16} />
-                  <span>Let's Talk</span>
+                  <span>Let&apos;s Talk</span>
                 </span>
                 <motion.div
                   className="absolute inset-0 bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500"

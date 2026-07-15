@@ -97,7 +97,7 @@ const Footer = () => {
                   onClick={() => scrollToSection('#contact')}
                   className="bg-gradient-to-r from-blue-500 to-purple-500 text-white px-6 py-2 rounded-full font-semibold text-sm hover:shadow-lg transition-all duration-300 inline-block"
                 >
-                  Let's Connect
+                  Let&apos;s Connect
                 </motion.button>
               </div>
             </div>

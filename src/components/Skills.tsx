@@ -235,8 +235,8 @@ const Skills = () => {
             className="text-center"
           >
             <p className="text-gray-400 mb-6 max-w-2xl mx-auto">
-              I'm always eager to learn new technologies and improve my skills. 
-              Let's discuss how I can help bring your project to life!
+              I&apos;m always eager to learn new technologies and improve my skills.
+              Let&apos;s discuss how I can help bring your project to life!
             </p>
             <motion.button
               whileHover={{ scale: 1.05 }}

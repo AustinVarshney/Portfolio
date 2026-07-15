@@ -202,7 +202,7 @@ const About = () => {
                 
                 <div className="space-y-4 text-gray-300 leading-relaxed">
                   <p className="text-lg">
-                    I'm a dedicated full-stack developer with a passion for creating 
+                    I&apos;m a dedicated full-stack developer with a passion for creating
                     <span className="text-blue-400 font-semibold"> innovative digital solutions</span>. 
                     My journey in web development started with curiosity and has evolved into a deep love for crafting 
                     <span className="text-purple-400 font-semibold"> exceptional user experiences</span>.
@@ -217,7 +217,7 @@ const About = () => {
                   </p>
                   
                   <p>
-                    When I'm not coding, you can find me exploring new technologies, 
+                    When I&apos;m not coding, you can find me exploring new technologies,
                     contributing to open-source projects, or sharing knowledge with the developer community.
                   </p>
                 </div>
@@ -273,7 +273,7 @@ const About = () => {
                   onClick={() => document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' })}
                   className="w-fit btn-animated bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white px-8 py-4 rounded-2xl font-semibold shadow-lg hover:shadow-2xl transition-all duration-200 ease-out flex items-center space-x-2"
                 >
-                  <span>Let's Work Together</span>
+                  <span>Let&apos;s Work Together</span>
                   <Zap size={20} />
                 </motion.button>
                 

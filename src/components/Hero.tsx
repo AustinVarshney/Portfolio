@@ -181,7 +181,7 @@ const Hero = () => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.5 }}
               >
-                Hi, I'm{' '}
+                Hi, I&apos;m{' '}
                 <motion.span 
                   className="bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent relative"
                   animate={{ 
